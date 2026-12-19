@@ -1,0 +1,5 @@
+# File tam va ban dong goi trung gian
+*.apk
+*.aab
+.DS_Store
+Thumbs.db
