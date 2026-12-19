@@ -184,17 +184,23 @@ Trong quá trình kiểm thử có phát sinh một lỗi hiển thị: phép t�
 
 Kết quả chạy thật trên điện thoại được minh chứng qua các hình dưới đây. Màn hình thông tin tác giả hiển thị đủ bốn mục đã điền, sau khi nhấn nút lưu xuất hiện thông báo "Đã lưu thông tin." Màn hình giải toán thực hiện phép chia 125 ÷ 5 = 25 với đủ hai ô nhập số a và số b. Màn hình chính hiển thị biểu tượng √x, tên ứng dụng, khung dạng toán hỗ trợ và hai nút điều hướng.
 
-![Info tác giả trên điện thoại](images/H6-info-tac-gia.jpg)
+<p align="center">
+  <img src="images/H6-info-tac-gia.jpg" alt="Info tác giả trên điện thoại" width="180">
+</p>
 
-*Hình 6: Màn hình thông tin tác giả trên điện thoại sau khi lưu, kèm thông báo "Đã lưu thông tin."*
+<p align="center"><em>Hình 6: Màn hình thông tin tác giả trên điện thoại sau khi lưu, kèm thông báo "Đã lưu thông tin."</em></p>
 
-![Demo giải toán trên điện thoại](images/H7-demo-giai-toan.jpg)
+<p align="center">
+  <img src="images/H7-demo-giai-toan.jpg" alt="Demo giải toán trên điện thoại" width="180">
+</p>
 
-*Hình 7: Demo giải toán trên điện thoại với phép chia 125 ÷ 5 = 25.*
+<p align="center"><em>Hình 7: Demo giải toán trên điện thoại với phép chia 125 ÷ 5 = 25.</em></p>
 
-![Giao diện tổng quan trên điện thoại](images/H8-giao-dien-tong-quan.jpg)
+<p align="center">
+  <img src="images/H8-giao-dien-tong-quan.jpg" alt="Giao diện tổng quan trên điện thoại" width="180">
+</p>
 
-*Hình 8: Giao diện tổng quan của màn hình chính khi chạy trên điện thoại.*
+<p align="center"><em>Hình 8: Giao diện tổng quan của màn hình chính khi chạy trên điện thoại.</em></p>
 
 ## 7. Đánh giá
 
