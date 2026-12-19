@@ -1,18 +1,7 @@
-# Bài tập MIT App Inventor: Ứng dụng Giải Toán Nhanh
-
-## Thông tin sinh viên và sản phẩm
-
-| Nội dung | Thông tin |
-|---|---|
-| Họ và tên | Trần Nhất Nam |
-| Mã sinh viên | K235480106001 |
-| Lớp | K59KMT |
-| Trường | Trường Đại học Kỹ thuật Công nghiệp |
-| Công cụ sử dụng | MIT App Inventor |
-| Tên ứng dụng | Giải Toán Nhanh |
-| Số màn hình | 3 màn hình |
-| File mã nguồn | `app/GiaiToan_TranNhatNam.aia` |
-| Thiết bị kiểm thử | Điện thoại Android màn hình 2800 × 1260 |
+# MÔN HỌC: PHÁT TRIỂN ỨNG DỰNG TRÊN THIẾT BỊ DI ĐỘNG - THS.ĐỖ DUY CỐP
+## Họ và tên: Trần Nhất Nam
+## MSSV: K235480106001
+## Lớp: K59KMT
 
 ## 1. Yêu cầu đề bài
 
@@ -216,15 +205,11 @@ Bài tập đã hoàn thành với sản phẩm là ứng dụng Giải Toán Nh
 
 Qua bài tập, cách sử dụng MIT App Inventor được nắm rõ ở cả hai phần Designer và Blocks, phân biệt được vai trò của file .aia, mã QR AI Companion và file APK, đồng thời thực hiện được đầy đủ quy trình từ ý tưởng, xây dựng, kiểm thử trên thiết bị thật đến đóng gói và chia sẻ sản phẩm. Đây là nền tảng phù hợp để tiếp tục phát triển các ứng dụng di động lớn hơn trong các bài tập tiếp theo.
 
-## 9. Hướng dẫn chạy lại và đưa lên GitHub
-
-Import dự án: vào MIT App Inventor, chọn Projects → Import project (.aia) from my computer, chọn file `app/GiaiToan_TranNhatNam.aia`. Chạy thử bằng Connect → AI Companion rồi quét mã QR bằng ứng dụng MIT AI2 Companion. Tạo file cài đặt bằng Build → Android App (.apk).
-
-Cấu trúc thư mục dự án:
+## 9. Cấu trúc thư mục bài tập
 
 ```text
-MITAppInventor_GiaiToan_TranNhatNam_K235480106001/
-├── README.md
+Baitap1_PTUDTTBDD/
+├── baitap1.md
 ├── app/
 │   └── GiaiToan_TranNhatNam.aia
 └── images/
@@ -236,17 +221,6 @@ MITAppInventor_GiaiToan_TranNhatNam_K235480106001/
     ├── H6-info-tac-gia.jpg
     ├── H7-demo-giai-toan.jpg
     └── H8-giao-dien-tong-quan.jpg
-```
-
-Đưa lên GitHub, thực hiện trong thư mục dự án:
-
-```bash
-git init
-git add .
-git commit -m "Hoan thanh ung dung Giai Toan Nhanh bang MIT App Inventor"
-git branch -M main
-git remote add origin <duong-dan-kho-luu-tru-github>
-git push -u origin main
 ```
 
 ## Tài liệu tham khảo
